@@ -1,1 +1,2 @@
 Este es un archivo de ejemplo del curso de GitHub
+Esta es la segunda línea en el banch nueva-funcionalidad
